@@ -39,12 +39,15 @@ The system continuously tracks the hand and updates the visual state according t
 
 ## Preview
 
-\<!-- Add project screenshots or GIFs here -->
+<!-- Add project screenshots or GIFs here -->
 
-\<p align="center">   \<img src="doc/ss1.png" width="80%" alt="AETHER particle visualization"/> \</p>
+<p align="center">
+  <img src="doc/ss1.png" width="80%" alt="AETHER particle visualization"/>
+</p>
 
-\<p align="center">   \<i>Interactive particle visualization controlled through hand gestures.\</i> \</p>
-
+<p align="center">
+  <i>Interactive particle visualization controlled through hand gestures.</i>
+</p>
 ## Tech Stack
 
 | Technology  | Purpose                                             |
